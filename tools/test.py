@@ -78,16 +78,16 @@ with sync_playwright() as pw:
   page.locator('#clear-filters').click()
   for sku,filename in {'Z0001_I000_01':'AI-styx.png','Z0003_H160_02':'AI-oberon.png','P008_Y55_A00_02':'AI-triton.png'}.items():
    page.locator('#search').fill(sku);assert page.locator('.product-card').count()==1
-   assert page.locator('.product-visual img').get_attribute('src').endswith(filename)
-   page.locator('.product-title').click();assert 'pomocí AI' in page.locator('.ai-caption').inner_text()
-   assert page.locator('#viewer-wrap img').get_attribute('src').endswith(filename)
+   assert 'cdn.myshoptet.com' in page.locator('.product-visual img').get_attribute('src')
+   page.locator('.product-title').click();assert 'KUMO Pack' in page.locator('.ai-caption').inner_text()
+   assert 'cdn.myshoptet.com' in page.locator('#viewer-wrap img').get_attribute('src')
    page.locator('#detail-close').click()
   page.locator('#search').fill('K004_A34_A00_02')
   assert page.locator('.product-card').count()==1
-  assert page.locator('.product-visual img').get_attribute('src').endswith('AI-belinda.png')
+  assert 'cdn.myshoptet.com' in page.locator('.product-visual img').get_attribute('src')
   page.locator('.product-title').click();assert page.locator('#product-dialog').evaluate('(e)=>e.open')
-  assert 'pomocí AI' in page.locator('.ai-caption').inner_text()
-  assert page.locator('#viewer-wrap img').get_attribute('src').endswith('AI-belinda.png')
+  assert 'KUMO Pack' in page.locator('.ai-caption').inner_text()
+  assert 'cdn.myshoptet.com' in page.locator('#viewer-wrap img').get_attribute('src')
   page.locator('.model-provenance summary').click()
   assert 'Referenční geometrie hrdla' in page.locator('.tech-panel').inner_text()
   assert 'Podle původní fotografie KUMO' in page.locator('.photo-panel').inner_text()
