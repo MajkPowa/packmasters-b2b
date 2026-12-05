@@ -1,0 +1,366 @@
+[
+  {
+    "name": "reference-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98,
+      "P": 4.24
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry only"
+  },
+  {
+    "name": "reference-sp24-410",
+    "standard": "sp24-410",
+    "measured_mm": {
+      "T": 23.67,
+      "E": 21.54,
+      "Imin": 13.11,
+      "H": 16.41,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry only"
+  },
+  {
+    "name": "reference-sp18-415",
+    "standard": "sp18-415",
+    "measured_mm": {
+      "T": 17.68,
+      "E": 15.54,
+      "Imin": 8.26,
+      "H": 15.67,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65132a7e7c303af21bae8d84_sp415.pdf",
+    "scope": "reference neck geometry only"
+  },
+  {
+    "name": "reference-sp45-400",
+    "standard": "sp45-400",
+    "measured_mm": {
+      "T": 43.82,
+      "E": 41.43,
+      "Imin": 31.78,
+      "H": 10.24,
+      "P": 4.24
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e04b8ae2b939ebb370d_sp400.pdf",
+    "scope": "reference neck geometry only"
+  },
+  {
+    "name": "tech-davkovaci-1000-natural-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98001,
+      "P": 4.23999
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-lahev-250-white-sp24-410",
+    "standard": "sp24-410",
+    "measured_mm": {
+      "T": 23.67,
+      "E": 21.54,
+      "Imin": 13.11,
+      "H": 16.40999,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-a2c-250-clear-sp45-400",
+    "standard": "sp45-400",
+    "measured_mm": {
+      "T": 43.82,
+      "E": 41.43,
+      "Imin": 31.78,
+      "H": 10.24,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e04b8ae2b939ebb370d_sp400.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-100-natural-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-100-white-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-100-black-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-250-natural-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-250-white-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-250-natural-sp24-410",
+    "standard": "sp24-410",
+    "measured_mm": {
+      "T": 23.67,
+      "E": 21.54,
+      "Imin": 13.11,
+      "H": 16.40999,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-250-white-sp24-410",
+    "standard": "sp24-410",
+    "measured_mm": {
+      "T": 23.67,
+      "E": 21.54,
+      "Imin": 13.11,
+      "H": 16.40999,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-300-white-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-300-white-sp24-410",
+    "standard": "sp24-410",
+    "measured_mm": {
+      "T": 23.67,
+      "E": 21.54,
+      "Imin": 13.11,
+      "H": 16.41001,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-500-natural-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-500-white-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-500-black-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-1000-natural-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98001,
+      "P": 4.23999
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-1000-white-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98001,
+      "P": 4.23999
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-1000-black-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98001,
+      "P": 4.23999
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-larisa-500-clear-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-larisa-500-white-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-oxon-1000-white-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.98001,
+      "P": 4.23999
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-100-natural-sp18-415",
+    "standard": "sp18-415",
+    "measured_mm": {
+      "T": 17.68,
+      "E": 15.54,
+      "Imin": 8.26,
+      "H": 15.67,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65132a7e7c303af21bae8d84_sp415.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-belinda-100-white-sp18-415",
+    "standard": "sp18-415",
+    "measured_mm": {
+      "T": 17.68,
+      "E": 15.54,
+      "Imin": 8.26,
+      "H": 15.67,
+      "P": 3.18
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65132a7e7c303af21bae8d84_sp415.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  },
+  {
+    "name": "tech-beata-500-natural-sp28-410",
+    "standard": "sp28-410",
+    "measured_mm": {
+      "T": 27.38,
+      "E": 24.99,
+      "Imin": 15.6,
+      "H": 17.97999,
+      "P": 4.24001
+    },
+    "source": "https://cdn.prod.website-files.com/646b9f8f61d2f66e1f5d5e20/65131e402852d0e0ba3280f6_sp410.pdf",
+    "scope": "reference neck geometry verified; illustrative body"
+  }
+]
