@@ -1,5 +1,9 @@
 (() => {
   "use strict";
+  const dismissIntro=()=>document.documentElement.classList.remove("intro-active");
+  addEventListener("scroll",()=>{if(scrollY>60)dismissIntro()},{passive:true,once:true});
+  document.addEventListener("click",dismissIntro,{once:true});
+  setTimeout(dismissIntro,2700);
   const reduce=matchMedia("(prefers-reduced-motion: reduce)");
   const header=document.querySelector(".header"), hero=document.querySelector(".hero");
   const sections=[...document.querySelectorAll("main > section")];
