@@ -35,10 +35,11 @@ $('download-rfq').onclick=()=>{let url=URL.createObjectURL(new Blob(['\uFEFF'+rf
 $('copy-rfq').onclick=async()=>{try{await navigator.clipboard.writeText(rfq());$('feedback').textContent='Text poptávky byl zkopírován.'}catch(e){$('feedback').textContent='Kopírování není dostupné. Použijte stažení.'}};
 $('mail-rfq').onclick=()=>{const body=rfq();if(body.length>12000){$('feedback').textContent='Rozsáhlou poptávku stáhněte jako soubor.';return}location.href='mailto:?subject='+encodeURIComponent('HighPack — nezávazná poptávka')+'&body='+encodeURIComponent(body);$('feedback').textContent='E-mailový koncept se otevírá bez příjemce. Doplňte svůj ověřený obchodní kontakt.'};
 $('product-grid').addEventListener('click',e=>{const b=e.target.closest('[data-detail],[data-add]');if(!b)return;if(b.dataset.detail)showDetail(b.dataset.detail);else if(b.dataset.add){add(b.dataset.add);const original=b.innerHTML;b.textContent='Přidáno ✓';setTimeout(()=>{b.innerHTML=original},1200)}});
-function chooseCategory(c){reset();$('category').value=c;if(['Doypacky','Velkoobjemové pytle'].includes(c))$('line').value='flex';render();location.hash='catalog'}
-$$('[data-category]').forEach(b=>b.onclick=()=>chooseCategory(b.dataset.category));
-$$('[data-line]').forEach(b=>b.onclick=()=>{reset();$('line').value=b.dataset.line;render();location.hash='catalog'});
-$$('[data-industry]').forEach(b=>b.onclick=()=>{reset();$('search').value=b.dataset.industry;render();location.hash='catalog'});
+function goCatalog(){if(location.hash!=='#catalog')history.pushState(null,'','#catalog');$('catalog').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
+function chooseCategory(c,opts={}){reset();$('category').value=c;if(opts.material)$('material').value=opts.material;if(opts.query)$('search').value=opts.query;if(['Doypacky','Velkoobjemové pytle'].includes(c))$('line').value='flex';render();goCatalog()}
+$$('[data-category]').forEach(b=>b.onclick=()=>chooseCategory(b.dataset.category,{material:b.dataset.material,query:b.dataset.query}));
+$$('[data-line]').forEach(b=>b.onclick=()=>{reset();$('line').value=b.dataset.line;render();goCatalog()});
+$$('[data-industry]').forEach(b=>b.onclick=()=>{reset();$('search').value=b.dataset.industry;render();goCatalog()});
 fields.forEach(id=>$(id).addEventListener(id==='search'||id==='thread'?'input':'change',()=>{limit=18;render()}));$('clear-filters').onclick=reset;$('load-more').onclick=()=>{limit+=18;render()};
 $('cart-open').onclick=showCart;$('cta-cart').onclick=showCart;$('cart-close').onclick=()=>$('cart-dialog').close();$('detail-close').onclick=()=>$('product-dialog').close();
 $('cart-items').addEventListener('change',e=>{let b=e.target.closest('[data-qty]');if(!b)return;const q=Math.min(10000000,Math.max(1,Math.trunc(Number(b.value)||1)));cart[b.dataset.qty]=q;b.value=q;save()});
