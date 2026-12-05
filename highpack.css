@@ -55,3 +55,6 @@ body{background:var(--paper)}html{scroll-padding-top:84px}main{overflow:clip}.he
 @media(min-width:1024px){.hero-copy{width:min(65vw,930px);max-width:none}.hero-copy h1{max-width:800px}.hero-copy p{max-width:600px}.hero-universe{width:min(52vw,820px);mask-image:linear-gradient(90deg,transparent 0%,#000 23%,#000 95%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 23%,#000 95%,transparent 100%)}.universe-caption{top:2%;right:7%;bottom:auto}.universe-orbits{opacity:.9}}
 @media(min-width:1024px) and (max-width:1200px){.hero-copy{width:69vw}.hero-copy h1{max-width:680px}.hero-copy p{max-width:510px}}
 @media(min-width:1024px){.universe-caption{left:24%;right:auto;text-align:left;top:2%;gap:12px}}
+
+/* Keep the hero discovery link clickable above the copy layer. */
+.hero .explore{z-index:5}
