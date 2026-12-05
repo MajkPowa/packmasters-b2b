@@ -15,6 +15,9 @@ assert not any('price' in k.lower() or 'cena' in k.lower() for x in p+flex for k
 assert all((root/'assets'/'renders'/(x['model']+'.png')).is_file() and (root/'assets'/'models'/(x['model']+'.glb')).is_file() for x in p+flex)
 assert all((root/'assets'/'models'/(x['model']+'.glb')).read_bytes()[:4]==b'glTF' for x in flex)
 tech=json.loads((root/'technical-data.json').read_text(encoding='utf-8'))
+photo=json.loads((root/'photo-data.json').read_text(encoding='utf8'))['products']
+preview_names={photo.get(x['sku'],{}).get('geometry') or tech['products'][x['sku']].get('geometry') or x['model'] for x in p+flex}
+assert len(preview_names)==138 and all((root/'assets'/'previews'/(x+'.jpg')).read_bytes()[:2]==b'\xff\xd8' for x in preview_names)
 assert len(tech['products'])==148 and tech['pagesReviewed']==46 and tech['drawingsFound']==0
 assert sum(t['status']=='partial' for t in tech['products'].values())==29
 assert sum(t['status']=='illustrative' for t in tech['products'].values())==107
@@ -57,9 +60,10 @@ with sync_playwright() as pw:
   page.on('pageerror',lambda e:err.append(str(e)));page.on('response',lambda r:fails.append((r.status,r.url)) if r.status>=400 else None)
   page.goto(url,wait_until='networkidle');page.screenshot(path=str(root.parent/('packmasters-redesign-'+str(w)+'.png')))
   assert page.locator('#result-count').inner_text().startswith('148'),page.locator('#result-count').inner_text()
-  assert page.locator('.standard-card').count()==4
-  page.locator('.standards-head').scroll_into_view_if_needed()
-  page.wait_for_function("Array.from(document.querySelectorAll('.standard-card img')).every(i=>i.complete && i.naturalWidth>0)")
+  page.locator('#verification').select_option('photo');assert page.locator('#result-count').inner_text().startswith('102')
+  page.locator('#verification').select_option('without-photo');assert page.locator('#result-count').inner_text().startswith('34')
+  page.locator('#clear-filters').click()
+  assert page.locator('#technika').count()==0 and page.locator('a[href="#technika"]').count()==0
   page.locator('#verification').select_option('partial');assert page.locator('#result-count').inner_text().startswith('29')
   page.locator('#clear-filters').click()
   assert page.evaluate('document.documentElement.scrollWidth<=window.innerWidth'), 'overflow'
@@ -70,7 +74,10 @@ with sync_playwright() as pw:
   page.locator('#clear-filters').click();page.locator('#search').fill('K004_A34_A00_02')
   assert page.locator('.product-card').count()==1
   page.locator('.product-title').click();assert page.locator('#product-dialog').evaluate('(e)=>e.open')
+  page.locator('.model-provenance summary').click()
   assert 'Referenční geometrie hrdla' in page.locator('.tech-panel').inner_text()
+  assert 'Podle původní fotografie KUMO' in page.locator('.photo-panel').inner_text()
+  assert page.locator('.photo-panel a[href^="https://cdn.myshoptet.com/"]').count()>=1
   assert '27,38 mm' in page.locator('.tech-panel').inner_text();assert '1165380-1' in page.locator('.tech-panel').inner_text()
   assert page.locator('.detail-image a[href$=".blend"]').count()==1
   page.locator('#detail-qty').fill('1000');page.locator('#detail-add').click();assert 'přidána' in page.locator('#detail-feedback').inner_text()
@@ -78,7 +85,7 @@ with sync_playwright() as pw:
    page.wait_for_function("customElements.get('model-viewer')!==undefined")
    page.locator('#rotate-3d').click()
    page.wait_for_function("document.querySelector('model-viewer').loaded",timeout=30000)
-   assert page.locator('model-viewer').get_attribute('src').endswith('tech-belinda-500-white-sp28-410.glb')
+   assert page.locator('model-viewer').get_attribute('src').endswith('photo-03-belinda-500-white-sp28-410.glb')
   page.locator('#detail-close').click()
   page.locator('.catalog-tabs [data-line=flex]').click()
   assert page.locator('#result-count').inner_text().startswith('12')
@@ -86,7 +93,7 @@ with sync_playwright() as pw:
   page.locator('#category').select_option('Doypacky');assert page.locator('#result-count').inner_text().startswith('8')
   page.locator('#category').select_option('Velkoobjemové pytle');assert page.locator('#result-count').inner_text().startswith('4')
   page.locator('#targetFill').select_option('10–20 kg');assert page.locator('.product-card').count()==1
-  page.locator('.product-title').click();assert 'nikoli potvrzený produkt KUMO' in page.locator('.detail-info .note').first.inner_text();assert 'Dodavatel ani výkres' in page.locator('.tech-panel').inner_text()
+  page.locator('.product-title').click();assert 'nikoli potvrzený produkt KUMO' in page.locator('.detail-info .note').first.inner_text();page.locator('.model-provenance summary').click();assert 'Dodavatel ani výkres' in page.locator('.tech-panel').inner_text()
   page.locator('#detail-qty').fill('2500');page.locator('#detail-add').click()
   if w==1440:
    page.locator('#rotate-3d').click();page.wait_for_function("document.querySelector('model-viewer').loaded",timeout=30000)

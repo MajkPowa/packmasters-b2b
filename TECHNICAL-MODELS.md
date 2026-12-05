@@ -42,3 +42,6 @@ Přiložený technical-request.csv obsahuje všechny položky a chybějící pod
 - souhlas s publikováním geometrie a renderů.
 U flexibilních obalů: potvrdit skutečného dodavatele a SKU; rozvin, šířka/výška, klín, švy, bariéra a laminát, tloušťka, uzávěr, tolerance, zkoušky a cílová náplň podle skutečných rozměrů a použití.
 Kontaktní osoba ani dodavatel nebyli osloveni.
+
+## Navazující fotogrametrická rekonstrukce
+Na výslovné přání uživatele nebyl výrobce oslovován. Další iterace využívá 46 veřejných produktových fotografií a 101 vlastních Blender modelů pro 102 SKU; podrobnosti a rozdíl mezi měřenou projekcí a výrobními rozměry viz [PHOTO-RECONSTRUCTION.md](PHOTO-RECONSTRUCTION.md). Referenční metrické části zůstávají zachovány.

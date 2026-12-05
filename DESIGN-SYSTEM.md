@@ -37,10 +37,9 @@ Jeden 24×24 SVG grid, stroke 1,65, kulaté konce a spoje. 11 symbolů: šipka, 
 2. Kategorie — okamžitá navigace do typu.
 3. Flexibilní řada — jasné typy, poptávkové parametry, oddělený status.
 4. Katalog — 148 položek (136 SKU KUMO + 12 návrhových), produktové linie, kategorie, hledání, materiál, objem, cílová náplň, barva, závit/typ, řazení.
-5. Technická dokumentace — referenční standardy, podklad 3D modelu, stav chybějících rozměrových listů a zdrojové odkazy.
-6. Odvětví — potraviny/nápoje, kosmetika, chemie, výživa, káva, krmiva, pivovary/vinařství, zemědělství.
-7. Spolupráce — výběr, specifikace, ověření dodavatele, individuální nabídka.
-8. RFQ — výběr kusů, firma, IČO, místo, kontakt, četnost a poznámka; pro návrhové formáty také volitelné údaje o náplni, rozměrech, materiálu/bariéře, uzávěru a potisku; stáhnout, kopírovat, otevřít e-mail bez příjemce.
+5. Odvětví — potraviny/nápoje, kosmetika, chemie, výživa, káva, krmiva, pivovary/vinařství, zemědělství.
+6. Spolupráce — výběr, specifikace, ověření dodavatele, individuální nabídka.
+7. RFQ — výběr kusů, firma, IČO, místo, kontakt, četnost a poznámka; pro návrhové formáty také volitelné údaje o náplni, rozměrech, materiálu/bariéře, uzávěru a potisku; stáhnout, kopírovat, otevřít e-mail bez příjemce.
 
 ## Poptávkový UX a data
 - Dvě odlišné linie: existující KUMO SKU v public-data.json (beze změn) a nezávazné návrhové položky PM-* v pouches.json.
@@ -54,3 +53,5 @@ Jeden 24×24 SVG grid, stroke 1,65, kulaté konce a spoje. 11 symbolů: šipka, 
 - Generování dat: python tools/pouches.py
 - Blender: -b -t 4 --python tools/render-pouches.py
 - Regresní test: python tools/test.py [url]
+
+Technické zdroje jsou na přání uživatele skryty z hlavní stránky a dostupné jen v rozbalovacím detailu konkrétního produktu; žádné souhrnné technické karty.

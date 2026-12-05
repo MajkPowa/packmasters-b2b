@@ -110,15 +110,18 @@ def stage_and_export(s,name,objs,actual,source,reference=False):
  s.render.filepath='//../renders/'+name+'.png'
  bpy.context.preferences.filepaths.save_version=0
  bpy.ops.wm.save_as_mainfile(filepath=str(out/(name+'.blend')),compress=True)
-checks=[]
-for _,spec in data['standards'].items():
- s=clean_scene();m=material('Mint reference (not a supplier material)',(.17,.75,.49,1));objs,actual=neck(spec,m)
- name='reference-'+spec['id'];stage_and_export(s,name,objs,actual,spec,True);checks.append(dict(name=name,standard=spec['id'],measured_mm={k:round(v,5) for k,v in actual.items()},source=spec['source'],scope='reference neck geometry only'))
- print('VERIFIED',name,actual,flush=True)
-for job in data['geometryJobs']:
- p=job['product'];spec=data['standards'][job['standard']];s=clean_scene();c=palette.get(p['color'],palette['white']);trans=.9 if p['color']=='clear' else .4 if p['color']=='natural' else 0
- m=material('Illustrative '+p['color'],c,trans);b,origin=approximate_body(p,spec,m);n,actual=neck(spec,m,origin)
- name=job['geometry'];stage_and_export(s,name,[b]+n,actual,spec);checks.append(dict(name=name,standard=spec['id'],measured_mm={k:round(v,5) for k,v in actual.items()},source=spec['source'],scope='reference neck geometry verified; illustrative body'))
- print('VERIFIED',name,actual,flush=True)
-(out/'metric-verification.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2),encoding='utf-8')
-print('DONE',len(checks),flush=True)
+def main():
+ checks=[]
+ for _,spec in data['standards'].items():
+  s=clean_scene();m=material('Mint reference (not a supplier material)',(.17,.75,.49,1));objs,actual=neck(spec,m)
+  name='reference-'+spec['id'];stage_and_export(s,name,objs,actual,spec,True);checks.append(dict(name=name,standard=spec['id'],measured_mm={k:round(v,5) for k,v in actual.items()},source=spec['source'],scope='reference neck geometry only'))
+  print('VERIFIED',name,actual,flush=True)
+ for job in data['geometryJobs']:
+  p=job['product'];spec=data['standards'][job['standard']];s=clean_scene();c=palette.get(p['color'],palette['white']);trans=.9 if p['color']=='clear' else .4 if p['color']=='natural' else 0
+  m=material('Illustrative '+p['color'],c,trans);b,origin=approximate_body(p,spec,m);n,actual=neck(spec,m,origin)
+  name=job['geometry'];stage_and_export(s,name,[b]+n,actual,spec);checks.append(dict(name=name,standard=spec['id'],measured_mm={k:round(v,5) for k,v in actual.items()},source=spec['source'],scope='reference neck geometry verified; illustrative body'))
+  print('VERIFIED',name,actual,flush=True)
+ (out/'metric-verification.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2),encoding='utf-8')
+ print('DONE',len(checks),flush=True)
+
+if __name__=="__main__":main()
