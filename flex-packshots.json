@@ -1,0 +1,147 @@
+{
+  "PM-DP-XS": {
+    "file": "PM-DP-XS-AI.webp",
+    "referenceUrls": [
+      "https://www.rightpak.co.uk/index.php?product_id=1976&route=product%2Fproduct",
+      "https://www.rightpak.co.uk/image/cache/data/inventory/WMSP40_100_main-1360x1360.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-xs",
+    "masterFile": "PM-DP-XS-AI.png"
+  },
+  "PM-DP-S": {
+    "file": "PM-DP-S-AI.webp",
+    "referenceUrls": [
+      "https://www.rightpak.co.uk/index.php?product_id=2528&route=product%2Fproduct",
+      "https://www.rightpak.co.uk/image/cache/catalog/right-pak-2021/image/data/product_images_2021/grssp150-1-1360x1360.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-s",
+    "masterFile": "PM-DP-S-AI.png"
+  },
+  "PM-DP-M": {
+    "file": "PM-DP-M-AI.webp",
+    "referenceUrls": [
+      "https://www.bft-verpackungen.de/Stand-up-pouch-matt-black",
+      "https://www.bft-verpackungen.de/media/image/product/1399/lg/standbodenbeutel-matt-schwarz.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-m",
+    "masterFile": "PM-DP-M-AI.png"
+  },
+  "PM-DP-L": {
+    "file": "PM-DP-L-AI.webp",
+    "referenceUrls": [
+      "https://www.rightpak.co.uk/index.php?product_id=1856&route=product%2Fproduct",
+      "https://www.rightpak.co.uk/image/cache/data/inventory/WMSP500_100_main-1360x1360.jpg",
+      "https://www.embalagemplastica.net/saco-stand-up-pouch/saco-stand-up-pouch-branco-fosco-21x28-5cm-sem-visor"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-l",
+    "masterFile": "PM-DP-L-AI.png"
+  },
+  "PM-DP-XL": {
+    "file": "PM-DP-XL-AI.webp",
+    "referenceUrls": [
+      "https://www.rightpak.co.uk/index.php?product_id=2085&route=product%2Fproduct",
+      "https://www.rightpak.co.uk/image/cache/catalog/right-pak-2021/image/data/product_images_2021/grssp1kg-1-1360x1360.jpg",
+      "https://packagingdepotmanila.com/products/stand-up-pouch-w-zip-lock-matte-green"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-xl",
+    "masterFile": "PM-DP-XL-AI.png"
+  },
+  "PM-DP-XXL": {
+    "file": "PM-DP-XXL-AI.webp",
+    "referenceUrls": [
+      "https://swisspackag.ch/standbodenbeutel-schwarz-matt-2000-ml-210-x-310-mm-lebensmittelecht.html"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-xxl",
+    "masterFile": "PM-DP-XXL-AI.png"
+  },
+  "PM-DP-SP-S": {
+    "file": "PM-DP-SP-S-AI.webp",
+    "referenceUrls": [
+      "https://www.oumapack.com/flexible-packagings/stand-up-pouches-doypack/spouted-pouches/",
+      "https://s1.oumapack.com/wp-content/uploads/2022/02/Matt-Stand-up-spout-pouch.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-sp-s",
+    "masterFile": "PM-DP-SP-S-AI.png"
+  },
+  "PM-DP-SP-L": {
+    "file": "PM-DP-SP-L-AI.webp",
+    "referenceUrls": [
+      "https://www.oumapack.com/flexible-packagings/stand-up-pouches-doypack/spouted-pouches/",
+      "https://s1.oumapack.com/wp-content/uploads/2021/09/Spouted-Stand-Up-Pouch-in-Matt-Finishing.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-dp-sp-l",
+    "masterFile": "PM-DP-SP-L-AI.png"
+  },
+  "PM-BAG-BOX": {
+    "file": "PM-BAG-BOX-AI.webp",
+    "referenceUrls": [
+      "https://www.pouchdirect.com/flat-bottom-pouches/flat-bottom-pouch-matt-white-front-zipper",
+      "https://www.pouchdirect.com/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/3/4/34fb2.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-bag-box",
+    "masterFile": "PM-BAG-BOX-AI.png"
+  },
+  "PM-BAG-GUSSET-M": {
+    "file": "PM-BAG-GUSSET-M-AI.webp",
+    "referenceUrls": [
+      "https://flatbottom.eu/en/product/stabilo/71-stabilo-bag-5kg-200-pcs.html",
+      "https://flatbottom.eu/215-medium_default/stabilo-bag-5kg-200-pcs.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-bag-gusset-m",
+    "masterFile": "PM-BAG-GUSSET-M-AI.png"
+  },
+  "PM-BAG-GUSSET-L": {
+    "file": "PM-BAG-GUSSET-L-AI.webp",
+    "referenceUrls": [
+      "https://www.packagingmic.com/large-flat-bottom-pet-food-packaging-plastic-pouch-for-dog-and-cat-food-product/",
+      "https://www.packagingmic.com/uploads/1.Animal-Feed-Bags-Sacks-suppliers.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-bag-gusset-l",
+    "masterFile": "PM-BAG-GUSSET-L-AI.png"
+  },
+  "PM-BAG-GUSSET-XL": {
+    "file": "PM-BAG-GUSSET-XL-AI.webp",
+    "referenceUrls": [
+      "https://flatbottom.eu/en/product/stabilo/113-stabilo-bag-kraft-10-12kg-1916131114488.html",
+      "https://flatbottom.eu/372-medium_default/stabilo-bag-kraft-10-12kg.jpg"
+    ],
+    "concept": true,
+    "sourceType": "third-party structural packaging photo; no supplier or fit confirmation",
+    "generatedWith": "ChatGPT Image",
+    "3dGeometry": "flex-bag-gusset-xl",
+    "masterFile": "PM-BAG-GUSSET-XL-AI.png"
+  }
+}

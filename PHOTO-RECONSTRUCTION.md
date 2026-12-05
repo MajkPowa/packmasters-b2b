@@ -26,3 +26,7 @@ KUMO nebylo kontaktováno a technické výkresy nebyly vyžádány.
 
 ## Studiové náhledy
 Pro všech 148 variant je dostupných 138 unikátních studiových obrázků vyvedených z Blender renderů s bílým pozadím, bez změny tvaru. Ve čtyřech konkrétních SKU je na kartě navíc referenčně upravený packshot vytvořený pomocí ChatGPT Image: K004_A34_A00_02 (Belinda), Z0001_I000_01 (Styx), Z0003_H160_02 (Oberon), P008_Y55_A00_02 (Triton). Náhled je v detailu označený jako vizuální pomůcka; technická geometrie, Blender zdroj, odkaz na fotografii a GLB se nemění.
+
+## Flexibilní obaly: realistické náhledy
+Všech 12 návrhových SKU (8 doypacků, 4 flat-bottom / velkoobjemové pytle) má vlastní produktový packshot vytvořený pomocí ChatGPT Image podle skutečných fotografických předloh obdobných obalů z veřejných katalogů. Přehled jednotlivých doporučených podkladů a jejich vazby na SKU je v flex-packshots.json. Náhledy používají konceptové barvy PackMasters a neprezentují produkty cizích dodavatelů jako naše potvrzené zboží; skutečné výrobní parametry, kapacita, materiál a dostupnost jsou předmětem poptávky. Všechny samostatné 3D soubory a původní Blender náhledy zůstávají zachovány.
+Katalog používá komprimované kopie WebP, které zachovávají kompozici původních PNG. Originální AI výstupy jsou uložené vedle nich.

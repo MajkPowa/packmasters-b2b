@@ -19,6 +19,9 @@ photo=json.loads((root/'photo-data.json').read_text(encoding='utf8'))['products'
 preview_names={photo.get(x['sku'],{}).get('geometry') or tech['products'][x['sku']].get('geometry') or x['model'] for x in p+flex}
 assert len(preview_names)==138 and all((root/'assets'/'previews'/(x+'.jpg')).read_bytes()[:2]==b'\xff\xd8' for x in preview_names)
 assert len(list((root/'assets'/'previews'/'ai').glob('AI-*.png')))==4 and all(x.read_bytes()[:8]==b'\x89PNG\r\n\x1a\n' for x in (root/'assets'/'previews'/'ai').glob('AI-*.png'))
+flexshots=json.loads((root/'flex-packshots.json').read_text(encoding='utf8'))
+assert set(flexshots)=={x['sku'] for x in flex} and len(flexshots)==12
+assert all((root/'assets'/'previews'/'ai'/x['masterFile']).read_bytes()[:8]==b'\x89PNG\r\n\x1a\n' and (root/'assets'/'previews'/'ai'/x['file']).read_bytes()[8:12]==b'WEBP' and x['referenceUrls'] and x['concept'] for x in flexshots.values())
 assert len(tech['products'])==148 and tech['pagesReviewed']==46 and tech['drawingsFound']==0
 assert sum(t['status']=='partial' for t in tech['products'].values())==29
 assert sum(t['status']=='illustrative' for t in tech['products'].values())==107
@@ -101,6 +104,18 @@ with sync_playwright() as pw:
   page.locator('.catalog-tabs [data-line=flex]').click()
   assert page.locator('#result-count').inner_text().startswith('12')
   assert page.locator('.concept-card').count()==12
+  assert page.locator('.concept-card .product-visual img').count()==12
+  for sku,shot in flexshots.items():
+   card=page.locator('.product-visual[data-detail="'+sku+'"]')
+   assert card.locator('img').get_attribute('src').endswith(shot['file'])
+   card.click()
+   assert page.locator('#viewer-wrap img').get_attribute('src').endswith(shot['file'])
+   assert 'Nejde o potvrzený výrobek' in page.locator('.ai-caption').inner_text()
+   assert page.locator('.detail-image a[download][href$=".glb"]').get_attribute('href').endswith(shot['3dGeometry']+'.glb')
+   page.locator('.model-provenance summary').click()
+   assert page.locator('.photo-panel a').count()==len(shot['referenceUrls'])
+   page.locator('#detail-close').click()
+
   page.locator('#category').select_option('Doypacky');assert page.locator('#result-count').inner_text().startswith('8')
   page.locator('#category').select_option('Velkoobjemové pytle');assert page.locator('#result-count').inner_text().startswith('4')
   page.locator('#targetFill').select_option('10–20 kg');assert page.locator('.product-card').count()==1
