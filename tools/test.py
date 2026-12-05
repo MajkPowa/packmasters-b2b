@@ -86,14 +86,9 @@ with sync_playwright() as pw:
   assert page.locator('.product-card').count()==1
   assert 'cdn.myshoptet.com' in page.locator('.product-visual img').get_attribute('src')
   page.locator('.product-title').click();assert page.locator('#product-dialog').evaluate('(e)=>e.open')
+  assert page.locator('#detail-content .model-provenance, #detail-content a[download]').count()==0
   assert 'KUMO Pack' in page.locator('.ai-caption').inner_text()
   assert 'cdn.myshoptet.com' in page.locator('#viewer-wrap img').get_attribute('src')
-  page.locator('.model-provenance summary').click()
-  assert 'Referenční geometrie hrdla' in page.locator('.tech-panel').inner_text()
-  assert 'Podle původní fotografie KUMO' in page.locator('.photo-panel').inner_text()
-  assert page.locator('.photo-panel a[href^="https://cdn.myshoptet.com/"]').count()>=1
-  assert '27,38 mm' in page.locator('.tech-panel').inner_text();assert '1165380-1' in page.locator('.tech-panel').inner_text()
-  assert page.locator('.detail-image a[href$=".blend"]').count()==1
   page.locator('#detail-qty').fill('1000');page.locator('#detail-add').click();assert 'přidána' in page.locator('#detail-feedback').inner_text()
   if w==1440:
    page.wait_for_function("customElements.get('model-viewer')!==undefined")
@@ -109,17 +104,15 @@ with sync_playwright() as pw:
    card=page.locator('.product-visual[data-detail="'+sku+'"]')
    assert card.locator('img').get_attribute('src').endswith(shot['file'])
    card.click()
+   assert page.locator('#detail-content .model-provenance, #detail-content a[download]').count()==0
    assert page.locator('#viewer-wrap img').get_attribute('src').endswith(shot['file'])
    assert 'Nejde o potvrzený výrobek' in page.locator('.ai-caption').inner_text()
-   assert page.locator('.detail-image a[download][href$=".glb"]').get_attribute('href').endswith(shot['3dGeometry']+'.glb')
-   page.locator('.model-provenance summary').click()
-   assert page.locator('.photo-panel a').count()==len(shot['referenceUrls'])
    page.locator('#detail-close').click()
 
   page.locator('#category').select_option('Doypacky');assert page.locator('#result-count').inner_text().startswith('8')
   page.locator('#category').select_option('Velkoobjemové pytle');assert page.locator('#result-count').inner_text().startswith('4')
   page.locator('#targetFill').select_option('10–20 kg');assert page.locator('.product-card').count()==1
-  page.locator('.product-title').click();assert 'nikoli potvrzený produkt KUMO' in page.locator('.detail-info .note').first.inner_text();page.locator('.model-provenance summary').click();assert 'Dodavatel ani výkres' in page.locator('.tech-panel').inner_text()
+  page.locator('.product-title').click();assert 'nikoli potvrzený produkt KUMO' in page.locator('.detail-info .note').first.inner_text()
   page.locator('#detail-qty').fill('2500');page.locator('#detail-add').click()
   if w==1440:
    page.locator('#rotate-3d').click();page.wait_for_function("document.querySelector('model-viewer').loaded",timeout=30000)
