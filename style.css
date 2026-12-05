@@ -33,3 +33,5 @@ h1{font-size:clamp(64px,7.15vw,130px);letter-spacing:-.065em;font-weight:800;lin
 
 /* Consistent white studio product catalogue. */
 .product-visual,.concept-card .product-visual,.detail-image,.detail-image model-viewer{background:#fff}.product-visual img,.detail-image img{filter:none}
+
+.ai-caption{font-size:11px;line-height:1.4;color:var(--muted);text-align:center;margin:0 14px 8px}

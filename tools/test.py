@@ -18,6 +18,7 @@ tech=json.loads((root/'technical-data.json').read_text(encoding='utf-8'))
 photo=json.loads((root/'photo-data.json').read_text(encoding='utf8'))['products']
 preview_names={photo.get(x['sku'],{}).get('geometry') or tech['products'][x['sku']].get('geometry') or x['model'] for x in p+flex}
 assert len(preview_names)==138 and all((root/'assets'/'previews'/(x+'.jpg')).read_bytes()[:2]==b'\xff\xd8' for x in preview_names)
+assert len(list((root/'assets'/'previews'/'ai').glob('AI-*.png')))==4 and all(x.read_bytes()[:8]==b'\x89PNG\r\n\x1a\n' for x in (root/'assets'/'previews'/'ai').glob('AI-*.png'))
 assert len(tech['products'])==148 and tech['pagesReviewed']==46 and tech['drawingsFound']==0
 assert sum(t['status']=='partial' for t in tech['products'].values())==29
 assert sum(t['status']=='illustrative' for t in tech['products'].values())==107
@@ -71,9 +72,19 @@ with sync_playwright() as pw:
   if w==1440: assert page.locator('.hero').bounding_box()['height']>=h-110
   page.locator('.catalog-tabs [data-line=kumo]').click(); assert page.locator('#result-count').inner_text().startswith('136')
   page.locator('#category').select_option('Kanystry'); assert page.locator('#result-count').inner_text().startswith('6')
-  page.locator('#clear-filters').click();page.locator('#search').fill('K004_A34_A00_02')
+  page.locator('#clear-filters').click()
+  for sku,filename in {'Z0001_I000_01':'AI-styx.png','Z0003_H160_02':'AI-oberon.png','P008_Y55_A00_02':'AI-triton.png'}.items():
+   page.locator('#search').fill(sku);assert page.locator('.product-card').count()==1
+   assert page.locator('.product-visual img').get_attribute('src').endswith(filename)
+   page.locator('.product-title').click();assert 'pomocí AI' in page.locator('.ai-caption').inner_text()
+   assert page.locator('#viewer-wrap img').get_attribute('src').endswith(filename)
+   page.locator('#detail-close').click()
+  page.locator('#search').fill('K004_A34_A00_02')
   assert page.locator('.product-card').count()==1
+  assert page.locator('.product-visual img').get_attribute('src').endswith('AI-belinda.png')
   page.locator('.product-title').click();assert page.locator('#product-dialog').evaluate('(e)=>e.open')
+  assert 'pomocí AI' in page.locator('.ai-caption').inner_text()
+  assert page.locator('#viewer-wrap img').get_attribute('src').endswith('AI-belinda.png')
   page.locator('.model-provenance summary').click()
   assert 'Referenční geometrie hrdla' in page.locator('.tech-panel').inner_text()
   assert 'Podle původní fotografie KUMO' in page.locator('.photo-panel').inner_text()

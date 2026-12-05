@@ -23,3 +23,6 @@
 - tools/verify-photo-models.py: test všech souborů a zdrojů, nezávislé měření exportovaného GLB pro standardová hrdla a poměr šířky/výšky rekonstruovaných těles, kde lze přímo porovnat stejnou projekci. Není verifikací výrobního modelu.
 
 KUMO nebylo kontaktováno a technické výkresy nebyly vyžádány.
+
+## Studiové náhledy
+Pro všech 148 variant je dostupných 138 unikátních studiových obrázků vyvedených z Blender renderů s bílým pozadím, bez změny tvaru. Ve čtyřech konkrétních SKU je na kartě navíc referenčně upravený packshot vytvořený pomocí ChatGPT Image: K004_A34_A00_02 (Belinda), Z0001_I000_01 (Styx), Z0003_H160_02 (Oberon), P008_Y55_A00_02 (Triton). Náhled je v detailu označený jako vizuální pomůcka; technická geometrie, Blender zdroj, odkaz na fotografii a GLB se nemění.
