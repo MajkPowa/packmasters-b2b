@@ -130,7 +130,7 @@ with sync_playwright() as pw:
   assert page.locator('[data-qty="PM-BAG-GUSSET-XL"]').input_value()=='2500'
   page.locator('#company').fill('Test B2B CZ');page.locator('#location').fill('Praha');page.locator('#contact').fill('test@example.invalid');assert page.locator('#flex-rfq').is_visible();page.locator('#flex-fill').fill('Granule test');page.locator('#flex-material').fill('Bariéra k ověření')
   with page.expect_download() as d:page.locator('#download-rfq').click()
-  assert d.value.suggested_filename=='PackMasters-poptavka.txt'
+  assert d.value.suggested_filename=='HighPack-poptavka.txt'
   content=Path(d.value.path()).read_text(encoding='utf-8-sig')
   assert 'K004_A34_A00_02' in content and 'PM-BAG-GUSSET-XL' in content and 'návrhový formát, nikoli katalog KUMO' in content
   assert 'Granule test' in content and 'Bariéra k ověření' in content

@@ -1,0 +1,39 @@
+{
+  "reference": "https://www.eloqwnt.com/",
+  "fidelity": "mixed, original HighPack product visuals; optical background / showcase pacing inspired by visible reference, not a copy",
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "hero_duration": 8,
+  "showreel_duration": 12.0,
+  "motion": {
+    "hero": "periodic radial optical mint light, fixed deterministic grain",
+    "showreel": "four 3s scenes, eased title reveal .68s, product entrance .92s stagger .09s; 0.40s chapter dissolve"
+  },
+  "scene_titles": [
+    "LAHVE",
+    "KANYSTRY",
+    "DÓZY",
+    "DOYPACKY"
+  ],
+  "note": "3D illustrative product reconstructions and flexible concepts, not technical drawings. No audio.",
+  "tiles": {
+    "resolution": [
+      720,
+      480
+    ],
+    "fps": 24,
+    "duration": 4,
+    "motion": "continuous slow scale and offset, photographic studio source preserved",
+    "source_images": {
+      "bottles": "AI-belinda.png",
+      "canisters": "AI-oberon.png",
+      "jars": "AI-triton.png",
+      "doypacks": "PM-DP-XL-AI.webp",
+      "spouts": "PM-DP-SP-L-AI.webp",
+      "bags": "PM-BAG-GUSSET-XL-AI.webp"
+    }
+  }
+}
